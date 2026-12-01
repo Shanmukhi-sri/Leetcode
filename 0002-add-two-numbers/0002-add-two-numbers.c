@@ -3,7 +3,7 @@
  * struct ListNode {
  *     int val;
  *     struct ListNode *next;
- * };
+ * }; 
  */
 typedef struct ListNode node;
 struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
